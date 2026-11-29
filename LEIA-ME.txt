@@ -1,0 +1,9 @@
+Meu Controle Financeiro - versao instalavel (PWA)
+
+1. Publique o conteudo desta pasta em um endereco https (ex.: GitHub Pages, Netlify ou Cloudflare Pages).
+   Abrir o index.html direto do aparelho nao permite instalar.
+2. Abra o endereco no celular.
+   Android (Chrome): menu > Instalar app / Adicionar a tela inicial.
+   iPhone (Safari): Compartilhar > Adicionar a Tela de Inicio.
+3. Nesta versao os dados ficam somente no aparelho. Faca backup em "Dados e backup".
+   Os dados da versao publicada no Claude nao passam sozinhos para ca: baixe o backup la e restaure aqui.
